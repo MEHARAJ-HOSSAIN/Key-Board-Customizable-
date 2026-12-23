@@ -21,6 +21,7 @@
     height: 335px;
     width: 1000px;
     margin-top: 100px;
+    position: relative;
 }
 button{
     color: var(--Colour);
@@ -51,16 +52,15 @@ button:hover{
 }
 .line1{
     display: flex;
-    gap: 30px;
     margin:5px 0px 10px 0px ;
 }
 .end{
     font-size: 8px;
     width: 50px;
     display: flex;
-    justify-content: start;
+    justify-content: center;
     position: relative;
-    left: 205px;  
+    left: 370px;  
 }
 .line{
     height: 48px;
@@ -245,7 +245,7 @@ button:hover{
 }
 .theme{
     height: 100px;
-    width: 70%;
+    width: 800px;
     display: flex;
     align-items: center;
 }
